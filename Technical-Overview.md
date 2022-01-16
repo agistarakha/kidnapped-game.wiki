@@ -3,8 +3,8 @@
 **RAM:** 512MB
 
 ## **Tools Used**  
-|User|Tools|Use|
-|****|*****|***|
+|Users|Tools|Uses|
+|*****|*****|****|
 |Programmer|Unity|2020.3.20f1|
 |Programmer|Visual Studio Community|2019|
 
