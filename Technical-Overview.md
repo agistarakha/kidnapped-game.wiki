@@ -12,6 +12,7 @@
 * Unity 2D Template
 * Universal Render Pipeline untuk shader & lighting
 * Cinemachine Unity Package
+* Text Mesh Pro
 
 ## **File Format**
 |File Type|Extension|Description|
