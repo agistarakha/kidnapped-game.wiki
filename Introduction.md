@@ -10,7 +10,8 @@ Pada Game ini akan diimplementasikan fitur-fitur berikut:
 * Character Movement
 * Puzzle Mechanic
 * Object Interaction 
-* Get Key
+* Key Mechanic
 * Open Door
 * Show Object Information
+* Pop Up Object
 * 2D Light Implementation
