@@ -22,6 +22,7 @@
 |Video|.mp4||
 
 ## **Technical Code**
+|---|---|
 |**Platform**|Windows|
 |**Language**|C#|
 
