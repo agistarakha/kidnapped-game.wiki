@@ -4,7 +4,7 @@
 
 ## **Tools Used**  
 |Users|Tools|Uses|
-|-----|-----|----|
+|---|---|---|
 |Programmer|Unity|2020.3.20f1|
 |Programmer|Visual Studio Community|2019|
 
@@ -17,8 +17,12 @@
 |File Type|Extension|Description|
 |---|---|---|
 |Sprite|.png||
+|Script|.cs||
+|Audio|.mp3/.wav||
+|Video|.mp4||
 
 ## **Technical Code**
-
+|**Platform**|Windows|
+|**Language**|C#|
 
 
