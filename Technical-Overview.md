@@ -1,4 +1,4 @@
-## Target System Requirements
+## **Target System Requirements**
 **Platform/OS:** Web & Windows
 **RAM:** 512MB
 
