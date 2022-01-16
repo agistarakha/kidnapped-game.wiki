@@ -9,7 +9,7 @@ Lakukan pewarisan Class InteractiveObject ke Objek spesifik lain, seperti Pintu,
 Modul ini digunakan untuk mengatur jalannya permainan.  
 Berikut adalah beberapa hal yang dapat dilakukan oleh modul ini:  
 * Inisialisasi Game
-* Spawn Player
+* Spawn Player  
 **How to Use**  
 Buat Gameobject kosong pada unity(Disarankan pakai nama Game Manager). Kemudian, pasangkan script GameManager.cs pada Gameobject tersebut.
 ## **PromptManager.cs**
