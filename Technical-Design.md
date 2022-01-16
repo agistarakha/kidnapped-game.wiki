@@ -1,3 +1,3 @@
-**Class Diagram**
+## **Class Diagram**
 
-**Activity Diagram**
+## **Activity Diagram**
