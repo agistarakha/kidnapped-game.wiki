@@ -9,10 +9,14 @@
 |Programmer|Visual Studio Community|2019|
 
 ## **Engines & Middleware**
-
+* Unity 2D Template
+* Universal Render Pipeline untuk shader & lighting
+* Cinemachine Unity Package
 
 ## **File Format**
-
+|File Type|Extension|Description|
+|---|---|---|
+|Sprite|.png||
 
 ## **Technical Code**
 
