@@ -6,11 +6,11 @@ Target utama dalam game ini adalah mencari cara untuk Keluar dari mansion sambil
 
 **Project Scope**  
 Pada Game ini akan diimplementasikan fitur-fitur berikut:
-Membuat sistem untuk Spawn Karakter
-Character Movement
-Puzzle Mechanic
-Object Interaction 
-Get Key
-Open Door
-Show Object Information
-2D Light Implementation
+* Membuat sistem untuk Spawn Karakter
+* Character Movement
+* Puzzle Mechanic
+* Object Interaction 
+* Get Key
+* Open Door
+* Show Object Information
+* 2D Light Implementation
